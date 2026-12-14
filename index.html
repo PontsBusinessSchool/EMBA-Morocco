@@ -136,12 +136,12 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     .lead { max-width:510px; margin:32px 0 0; font-size:clamp(1rem,1.45vw,1.24rem); color:var(--muted); line-height:1.65; }
     .program-overview { margin-top:38px; }
     .program-overview p { margin:0; color:var(--muted); font-size:.93rem; line-height:1.7; }
-    .program-facts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px 25px; margin:26px 0; padding:0; }
+    .program-facts { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px 18px; margin:26px 0; padding:0; }
     .program-facts div { min-width:0; }
-    .program-facts dt { color:var(--muted); font-size:.73rem; margin:0 0 3px; }
-    .program-facts dd { color:var(--blue); font-size:.99rem; font-weight:700; line-height:1.4; margin:0; overflow-wrap:anywhere; }
-    .program-overview .program-extra { font-size:.84rem; }
-    .contact { margin-top:44px; }
+    .program-facts dt { color:var(--blue); font-size:clamp(.98rem,1.35vw,1.24rem); font-weight:700; line-height:1.4; margin:0 0 6px; }
+    .program-facts dd { color:var(--muted); font-size:.82rem; font-weight:400; line-height:1.5; margin:0; overflow-wrap:anywhere; }
+    .contact-description { color:var(--muted); margin:0 0 22px; font-size:.88rem; line-height:1.65; }
+    .contact { margin-top:72px; }
     .contact h2 { margin:0 0 12px; font-size:1.04rem; color:var(--blue); font-weight:700; }
     .name { font-size:1.13rem; font-weight:700; margin:0 0 2px; }
     .role { margin:0 0 21px; color:var(--muted); font-size:.94rem; }
@@ -155,7 +155,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     .whatsapp-button:hover { background:var(--navy); border-color:var(--navy); color:var(--white); }
     .card { background:transparent; padding:0; min-width:0; }
     .card h2 { font-size:clamp(1.45rem,2.05vw,1.78rem); font-weight:700; color:var(--blue); line-height:1.25; margin:2px 0 10px; }
-    .required-note { font-size:.81rem; color:var(--muted); margin:0 0 26px; }
+    .form-intro { margin:0 0 5px; font-size:.95rem; color:var(--blue-dark); }
+    .required-note { font-size:.76rem; color:var(--muted); margin:0 0 26px; }
     .req { color:var(--blue); font-weight:700; }
     .field-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
     .field { min-width:0; display:flex; flex-direction:column; gap:7px; }
@@ -173,9 +174,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     .phone-grid label { font-size:.76rem; color:var(--muted); }
     .phone-grid .field { gap:5px; }
     .hint { color:var(--muted); font-size:.78rem; line-height:1.45; }
-    .send { margin-top:27px; border:1px solid var(--lime); border-radius:0; background:var(--lime); color:var(--blue-dark); padding:12px 28px; min-height:47px; min-width:110px; font:inherit; font-weight:700; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; transition:background .15s,border-color .15s; }
+    .form-actions { display:flex; align-items:center; gap:18px; margin-top:27px; }
+    .send { flex:0 0 auto; margin:0; border:1px solid var(--lime); border-radius:0; background:var(--lime); color:var(--blue-dark); padding:12px 28px; min-height:47px; min-width:110px; font:inherit; font-weight:700; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; transition:background .15s,border-color .15s; }
     .send:hover { background:#bce900; border-color:#bce900; }
-    .data-note { margin:14px 0 0; font-size:.79rem; color:var(--muted); line-height:1.6; }
+    .data-note { margin:0; font-size:.69rem; color:var(--muted); line-height:1.5; max-width:300px; }
     .mobile-contact { display:none; }
     footer { margin-top:auto; background:var(--blue-dark); color:var(--white); }
     .footer-inner { display:flex; align-items:center; justify-content:space-between; gap:16px 30px; flex-wrap:wrap; padding-block:36px; }
@@ -197,7 +199,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       h1 { font-size:clamp(2.3rem,7vw,3.5rem); }
       .lead { margin-top:24px; max-width:none; }
       .desktop-contact { display:none; }
-      .mobile-contact { display:block; margin:2px 0 0; border-top:1px solid var(--line); padding-top:30px; }
+      .mobile-contact { display:block; margin:22px 0 0; border-top:1px solid var(--line); padding-top:30px; }
     }
     @media (max-width:480px) {
       .shell { width:calc(100% - 36px); }
@@ -209,7 +211,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       .field-grid { grid-template-columns:1fr; gap:19px; }
       .field-wide { grid-column:auto; }
       .required-note { margin-bottom:22px; }
+      .program-facts { grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px 16px; }
+      .form-actions { flex-direction:column; align-items:stretch; gap:10px; }
       .send { width:100%; }
+      .data-note { max-width:none; }
       .footer-inner { align-items:flex-start; flex-direction:column; gap:17px; padding-block:28px; }
       .footer-policies { gap:10px 17px; }
     }
@@ -232,7 +237,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   <main class="shell">
     <section class="intro" aria-labelledby="page-title">
       <h1 id="page-title">Global Executive<br><span>MBA in Morocco</span></h1>
-      <p class="lead">Designed for working executives, the Global Executive MBA develops your skills in leadership, strategy, and innovation through three applied projects connected to your professional goals.</p>
+      <p class="lead">Our Global Executive MBA in Casablanca is now project-based, built on real business challenges. Three 6-month projects in leadership, strategy, and innovation. Hands-on, agile learning, fully taught in English.</p>
         <a class="whatsapp-button" href="https://api.whatsapp.com/send/?phone=212660868156&amp;text&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.8a8.5 8.5 0 0 1-8.6 8.5 8.4 8.4 0 0 1-4.1-1l-4.2 1.1 1.1-4.2A8.5 8.5 0 1 1 20.5 11.8Z"/><path d="M9 8.2c-.4-.6-.9-.5-1.4 0-.7.7-.7 1.7-.2 2.7a8.3 8.3 0 0 0 4.3 4.1c1 .4 2 .3 2.7-.4.4-.4.5-.9 0-1.2l-1.4-.7c-.4-.2-.6 0-.9.3l-.4.4a6.1 6.1 0 0 1-2.8-2.7l.5-.5c.3-.3.3-.6.1-1Z"/></svg>
           Chat on WhatsApp
@@ -240,16 +245,15 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
       <div class="program-overview">
         <dl class="program-facts">
-          <div><dt>Duration</dt><dd>18 months</dd></div>
-          <div><dt>Format</dt><dd>One weekend per month</dd></div>
-          <div><dt>Language</dt><dd>English</dd></div>
-          <div><dt>Location</dt><dd>Casablanca</dd></div>
+          <div><dt>18 months</dt><dd>To your MBA degree</dd></div>
+          <div><dt>1 weekend</dt><dd>A month, Friday to Sunday</dd></div>
+          <div><dt>English</dt><dd>Language of all classes</dd></div>
         </dl>
-        <p class="program-extra">Classes take place in Casablanca, with opportunities to travel to Paris and Silicon Valley. Applicants need a bachelor’s or master’s degree and at least five years of professional experience.</p>
       </div>
 
       <section class="contact desktop-contact" aria-labelledby="direct-heading">
-        <h2 id="direct-heading">Contact admissions directly</h2>
+        <h2 id="direct-heading">Talk to our admissions team</h2>
+        <p class="contact-description">Global Executive MBA classes take place in Casablanca. Here is how you can reach out to our admissions team. We will help you choose the right program and prepare your application.</p>
         <p class="name">Nouzha Kadmiri</p>
         <p class="role">Director of Admissions</p>
         <ul class="contact-list">
@@ -261,6 +265,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
     <section class="card" aria-labelledby="form-heading">
       <h2 id="form-heading">Speak with our admissions team</h2>
+      <p class="form-intro">Please fill in the following fields.</p>
       <p class="required-note">Fields marked with an asterisk (<span class="req">*</span>) are required.</p>
       <!-- The form action and field names below are taken from the published Jotform HTML. -->
       <form action="https://eu-submit.jotform.com/submit/263474566865069" method="post" accept-charset="UTF-8" id="contact-form">
@@ -300,13 +305,16 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <textarea id="message" name="q6_q6_textarea4" placeholder="What would you like to know?" required></textarea>
           </div>
         </div>
-        <button class="send" type="submit">SEND</button>
-        <p class="data-note">Our admissions team will use your details to respond to your inquiry.</p>
+        <div class="form-actions">
+          <button class="send" type="submit">SEND</button>
+          <p class="data-note">Our admissions team will use your details to respond to your inquiry.</p>
+        </div>
       </form>
     </section>
 
     <section class="contact mobile-contact" aria-labelledby="direct-heading-mobile">
-      <h2 id="direct-heading-mobile">Contact admissions directly</h2>
+      <h2 id="direct-heading-mobile">Talk to our admissions team</h2>
+        <p class="contact-description">Global Executive MBA classes take place in Casablanca. Here is how you can reach out to our admissions team. We will help you choose the right program and prepare your application.</p>
         <p class="name">Nouzha Kadmiri</p>
         <p class="role">Director of Admissions</p>
         <ul class="contact-list">
